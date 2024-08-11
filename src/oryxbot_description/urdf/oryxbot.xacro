@@ -1,0 +1,16 @@
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="oryx_base" >
+
+<xacro:include filename="$(find oryxbot_description)/urdf/oryxbase.xacro" />
+<xacro:include filename="$(find oryxbot_description)/urdf/magician.xacro" />
+
+    <xacro:property name="armbase_offset_x" value="0.126" />
+    <xacro:property name="armbase_offset_y" value="0.0" />
+    <xacro:property name="armbase_offset_z" value="0.02" />
+    <xacro:property name="armbase_offset_yaw" value="-1.57" />
+    <joint name="control_box2arm_base_joint" type="fixed">
+        <origin xyz="${armbase_offset_x} ${armbase_offset_y} ${armbase_offset_z}" rpy="0 0 ${armbase_offset_yaw}" />
+        <parent link="control_box_Link"/>
+        <child link="magician_base_link"/>
+    </joint>
+
+</robot>
