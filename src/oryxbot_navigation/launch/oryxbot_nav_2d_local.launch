@@ -11,7 +11,7 @@
 <launch>
     <!--加载oryxbot
 	model description-->
-    <include file="$(find oryxbot_description)/launch/display.launch" />
+    <include file="$(find oryxbot_description)/launch/local_display.launch" />
     <!--oryxbot底盘-->
     <include file="$(find rei_robot_base)/launch/oryxbot_base.launch" />
     <!--laser
