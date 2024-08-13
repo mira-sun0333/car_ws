@@ -9,7 +9,7 @@
 <launch>
     <!--oryxbot
 	model description-->
-    <include file="$(find oryxbot_description)/launch/display.launch" />
+    <include file="$(find oryxbot_description)/launch/local_display.launch" />
     <!--map_server-->
     <include file="$(find oryxbot_navigation)/launch/map_server.launch" />
     <!--move_base-->
