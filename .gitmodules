@@ -31,3 +31,6 @@
 [submodule "src/robot_joy"]
 	path = src/robot_joy
 	url = https://gitee.com/reinovo/robot_joy.git
+[submodule "src/rei_robot_cruise"]
+	path = src/rei_robot_cruise
+	url = https://gitee.com/reinovo/rei_robot_cruise.git
