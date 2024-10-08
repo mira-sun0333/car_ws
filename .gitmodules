@@ -34,3 +34,6 @@
 [submodule "src/rei_robot_cruise"]
 	path = src/rei_robot_cruise
 	url = https://gitee.com/reinovo/rei_robot_cruise.git
+[submodule "src/map_manager"]
+	path = src/map_manager
+	url = https://gitee.com/reinovo/map_manager.git
