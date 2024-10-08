@@ -9,7 +9,7 @@
   <include file="$(find robot_joy)/launch/robot_joy.launch" />
 
 	<!--laser sensor激光雷达-->
-	<include file="$(find rei_ydlidar_nodelet)/launch/nodelet_2_lidar.launch" />
+	<include file="$(find rei_ydlidar_nodelet)/launch/lidar.launch" />
 
   <!-- SLAM: Gmapping, Cartographer -->
   <include file="$(find oryxbot_slam)/launch/oryxbot_$(arg slam_methods).launch"/>   
