@@ -1,6 +1,5 @@
 <launch>
   <arg name="model" default="$(find xacro)/xacro --inorder '$(find oryxbot_description)/xacro/oryxbot.xacro'" />
-  <arg name="gui" default="false" />
   <param name="robot_description" command="$(arg model)" />
   <node
     name="joint_state_publisher"
