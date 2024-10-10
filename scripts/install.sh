@@ -42,7 +42,7 @@ make&&sudo make install
 cd ../..
 rm YDLidar-SDK -rf
 cp .reinovo ~ -rf
-sudo cp -p ./reinovo_oryxbot.rules /etc/udev/rules.d/
+sudo cp -p ./100-reinovo-oryxbot.rules /etc/udev/rules.d/
 
 cd ~/oryxbot_ws
 catkin_make -j4
