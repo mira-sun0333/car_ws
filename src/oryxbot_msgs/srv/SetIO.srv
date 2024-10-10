@@ -1,4 +1,0 @@
-int32 IO_num
-bool IO_value
----
-bool result

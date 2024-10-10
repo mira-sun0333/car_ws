@@ -8,7 +8,7 @@ project(oryxbot_jacking)
 ## if COMPONENTS list like find_package(catkin REQUIRED COMPONENTS xyz)
 ## is used, also find other catkin packages
 find_package(catkin REQUIRED COMPONENTS
-  oryxbot_msgs
+  rei_robot_base
   roscpp
 )
 catkin_package()

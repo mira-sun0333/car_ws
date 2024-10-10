@@ -1,0 +1,24 @@
+<!--                                                                            
+  oryxbot navigation simulation:
+  - gazebo
+  - map_server
+  - move_base
+  - amcl
+  - rviz view
+ --> 
+
+<launch>
+	<!--加载oryxbot model description-->
+  <include file="$(find oryxbot_description)/launch/load_urdf.launch" />
+	<!--map_server-->
+	<include file="$(find map_manager)/launch/map_load.launch"/>
+	<!--move_base-->
+	<include file="$(find oryxbot_navigation)/launch/move_base.launch"/>
+	<!-- oryxbot base & kinematics-->  
+  <include file="$(find rei_robot_base)/launch/base.launch" /> 
+	<!--laser sensor激光雷达-->
+	<include file="$(find rei_ydlidar_nodelet)/launch/lidar.launch" />
+	<!--amcl-->
+	<include file="$(find oryxbot_navigation)/launch/amcl.launch"/>
+	<!--  **************** Visualisation ****************  -->
+</launch>
