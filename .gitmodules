@@ -37,3 +37,9 @@
 [submodule "src/map_manager"]
 	path = src/map_manager
 	url = https://gitee.com/reinovo/map_manager.git
+[submodule "src/oryxbot_jacking"]
+	path = src/oryxbot_jacking
+	url = https://gitee.com/reinovo/oryxbot_jacking.git
+[submodule "src/oryxbot_conveyer"]
+	path = src/oryxbot_conveyer
+	url = https://gitee.com/reinovo/oryxbot_conveyer.git
