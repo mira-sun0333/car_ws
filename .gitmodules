@@ -43,3 +43,6 @@
 [submodule "src/oryxbot_conveyer"]
 	path = src/oryxbot_conveyer
 	url = https://gitee.com/reinovo/oryxbot_conveyer.git
+[submodule "src/oryxbot_description"]
+	path = src/oryxbot_description
+	url = https://gitee.com/reinovo/oryxbot_description.git
