@@ -16,7 +16,7 @@
 
 <launch>
   <!-- Arguments -->
-  <arg name="configuration_basename" default="oryxbot_lds_2d.lua"/>
+  <arg name="configuration_basename" default="oryxbot_2d.lua"/>
 
   <!-- move_base -->
   <!--include file="$(find oryxbot_navigation)/launch/move_base.launch">
@@ -28,7 +28,8 @@
         args="-configuration_directory $(find oryxbot_slam)/config
               -configuration_basename $(arg configuration_basename)"
         output="screen">
-    <remap from="/imu" to="/flat_imu"/>
+    <remap from="scan" to="/fuse_scan" />
+    <!-- <remap from="/imu" to="/flat_imu"/> -->
     <!--remap from="points2" to="/camera/depth/points" / -->
   </node>
 
