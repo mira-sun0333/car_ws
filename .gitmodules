@@ -43,3 +43,6 @@
 [submodule "src/oryxbot_description"]
 	path = src/oryxbot_description
 	url = https://gitee.com/reinovo/oryxbot_description.git
+[submodule "src/cspc_lidar"]
+	path = src/cspc_lidar
+	url = https://gitee.com/reinovo/cspc_lidar.git
