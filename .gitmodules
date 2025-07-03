@@ -22,9 +22,6 @@
 [submodule "src/rei_lidar_fuse"]
 	path = src/rei_lidar_fuse
 	url = https://gitee.com/reinovo/rei_lidar_fuse.git
-[submodule "src/rei_ydlidar_nodelet"]
-	path = src/rei_ydlidar_nodelet
-	url = https://gitee.com/reinovo/rei_ydlidar_nodelet.git
 [submodule "src/relative_move"]
 	path = src/relative_move
 	url = https://gitee.com/reinovo/relative_move.git
