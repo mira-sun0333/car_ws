@@ -8,14 +8,19 @@
  --> 
 
 <launch>
+    <arg name="map_file_name" default="home"/>
+    <arg name="map_directory" default="$(env MAP_DIRECTORY)"/>
 	<!--加载oryxbot model description-->
-  <include file="$(find oryxbot_description)/launch/load_urdf.launch" />
+    <include file="$(find oryxbot_description)/launch/load_urdf.launch" />
 	<!--map_server-->
-	<include file="$(find map_manager)/launch/map_load.launch"/>
+	<include file="$(find map_manager)/launch/map_load.launch">
+		<arg name="map_file" value="$(arg map_file_name)"/>
+		<arg name="map_directory" value="$(arg map_directory)"/>
+	</include>
 	<!--move_base-->
 	<include file="$(find oryxbot_navigation)/launch/move_base.launch"/>
 	<!-- oryxbot base & kinematics-->  
-  <include file="$(find rei_robot_base)/launch/base.launch" /> 
+    <include file="$(find rei_robot_base)/launch/base.launch" /> 
 	<!--laser sensor激光雷达-->
 	<include file="$(find rei_ydlidar_nodelet)/launch/lidar.launch" />
 	<!--amcl-->

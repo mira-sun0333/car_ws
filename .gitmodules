@@ -22,9 +22,6 @@
 [submodule "src/rei_lidar_fuse"]
 	path = src/rei_lidar_fuse
 	url = https://gitee.com/reinovo/rei_lidar_fuse.git
-[submodule "src/rei_ydlidar_nodelet"]
-	path = src/rei_ydlidar_nodelet
-	url = https://gitee.com/reinovo/rei_ydlidar_nodelet.git
 [submodule "src/relative_move"]
 	path = src/relative_move
 	url = https://gitee.com/reinovo/relative_move.git
@@ -37,3 +34,15 @@
 [submodule "src/map_manager"]
 	path = src/map_manager
 	url = https://gitee.com/reinovo/map_manager.git
+[submodule "src/oryxbot_jacking"]
+	path = src/oryxbot_jacking
+	url = https://gitee.com/reinovo/oryxbot_jacking.git
+[submodule "src/oryxbot_conveyer"]
+	path = src/oryxbot_conveyer
+	url = https://gitee.com/reinovo/oryxbot_conveyer.git
+[submodule "src/oryxbot_description"]
+	path = src/oryxbot_description
+	url = https://gitee.com/reinovo/oryxbot_description.git
+[submodule "src/cspc_lidar"]
+	path = src/cspc_lidar
+	url = https://gitee.com/reinovo/cspc_lidar.git
