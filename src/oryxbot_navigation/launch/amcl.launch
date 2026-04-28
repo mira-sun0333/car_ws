@@ -1,4 +1,5 @@
 <launch>
+  <arg name="map_file" default="test"/>
   <arg name="use_map_topic"   default="true"/>
   <arg name="scan_topic"      default="fuse_scan"/>
   
