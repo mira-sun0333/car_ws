@@ -3,3 +3,5 @@ build/
 devel/
 src/CMakeLists.txt
 .catkin_workspace
+frames.gv
+frames.pdf
