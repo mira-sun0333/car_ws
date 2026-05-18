@@ -9,7 +9,7 @@
 	url = https://gitee.com/reinovo/ar_track_alvar.git
 [submodule "src/arm_controller"]
 	path = src/arm_controller
-	url = https://gitee.com/reinovo/arm_controller.git
+	url = https://github.com/opportunism-xiao/arm_controller.git
 [submodule "src/auto_charging"]
 	path = src/auto_charging
 	url = https://gitee.com/reinovo/auto_charging.git
